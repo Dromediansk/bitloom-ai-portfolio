@@ -67,9 +67,9 @@
           "state": "Live at <link>wishlist.bitloom.sk</link>, in use by its first customers."
         },
         "readnest": {
-          "name": "ReadNest",
-          "for": "Readers who track books and keep notes on ideas.",
-          "did": "Product and full-stack. Local-only by design: nothing leaves the phone.",
+          "name": "Readnest",
+          "for": "Readers who want to remember and use what they read.",
+          "did": "Product, design and full-stack. Saved ideas come back a few a day; no account, and notes stay on the phone.",
           "fibre": "React Native, Expo, TypeScript",
           "state": "Pre-launch."
         },
@@ -230,8 +230,8 @@
         "description": "A web app where families, friends and colleagues share wishes in groups. Bitloom shaped the product and built it end to end; the first version was ready in two hours thanks to AI-assisted development. Live and used by its first customers."
       },
       "readnest": {
-        "title": "ReadNest",
-        "description": "A mobile app for readers who track their books and keep notes on the ideas worth remembering. Local-only by design: no account, no server, nothing leaves the phone. Product and full-stack development by Bitloom, now preparing for launch."
+        "title": "Readnest",
+        "description": "A mobile app that helps readers remember what they read. Save an idea from a book in seconds, and a few come back each day to keep, reword or try in real life. No account and no ads; ideas and notes are stored on the phone. Product, design and full-stack development by Bitloom, now preparing for launch."
       },
       "holaEspanol": {
         "title": "Hola Español",

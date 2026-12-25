@@ -67,9 +67,9 @@
           "state": "V prevádzke na <link>wishlist.bitloom.sk</link>, používajú ho prví zákazníci."
         },
         "readnest": {
-          "name": "ReadNest",
-          "for": "Čitatelia, ktorí si chcú viesť prehľad o knihách a zapisovať si myšlienky.",
-          "did": "Návrh produktu a full-stack vývoj. Všetky dáta zostávajú v telefóne, nič sa neodosiela.",
+          "name": "Readnest",
+          "for": "Čitatelia, ktorí si chcú z kníh zapamätať viac a využiť to.",
+          "did": "Návrh produktu, dizajn a full-stack vývoj. Uložené myšlienky sa každý deň po troškách pripomínajú; bez účtu, poznámky zostávajú v telefóne.",
           "fibre": "React Native, Expo, TypeScript",
           "state": "Pred spustením."
         },
@@ -230,8 +230,8 @@
         "description": "Webová aplikácia, v ktorej si rodiny, priatelia a kolegovia zdieľajú priania v skupinách. Bitloom navrhol produkt a postavil ho od začiatku do konca; prvá verzia vznikla s pomocou AI za dve hodiny. V prevádzke, používajú ho prví zákazníci."
       },
       "readnest": {
-        "title": "ReadNest",
-        "description": "Mobilná aplikácia pre čitateľov, ktorí si chcú viesť prehľad o knihách a zapisovať si myšlienky, ktoré stoja za zapamätanie. Všetky dáta zostávajú v telefóne: bez účtu, bez servera, nič sa neodosiela. Návrh produktu a full-stack vývoj od Bitloomu, momentálne pred spustením."
+        "title": "Readnest",
+        "description": "Mobilná aplikácia, vďaka ktorej si z kníh zapamätáte viac. Myšlienku si uložíte za pár sekúnd a každý deň sa vám ich niekoľko pripomenie: necháte si ich, prepíšete vlastnými slovami alebo vyskúšate v praxi. Bez účtu a bez reklám, myšlienky a poznámky sú uložené v telefóne. Návrh produktu, dizajn a full-stack vývoj od Bitloomu, momentálne pred spustením."
       },
       "holaEspanol": {
         "title": "Hola Español",
