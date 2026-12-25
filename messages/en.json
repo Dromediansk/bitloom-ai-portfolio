@@ -69,9 +69,9 @@
         "readnest": {
           "name": "Readnest",
           "for": "Readers who want to remember and use what they read.",
-          "did": "Product, design and full-stack. Saved ideas come back a few a day; no account, and notes stay on the phone.",
+          "did": "Product, design and development for Android and iOS. A few saved ideas come back each day; no account, and notes are stored on the phone.",
           "fibre": "React Native, Expo, TypeScript",
-          "state": "Pre-launch."
+          "state": "Pre-launch. The source code is public."
         },
         "holaEspanol": {
           "name": "Hola Español",
@@ -231,7 +231,7 @@
       },
       "readnest": {
         "title": "Readnest",
-        "description": "A mobile app that helps readers remember what they read. Save an idea from a book in seconds, and a few come back each day to keep, reword or try in real life. No account and no ads; ideas and notes are stored on the phone. Product, design and full-stack development by Bitloom, now preparing for launch."
+        "description": "A mobile app for Android and iOS that helps readers remember what they read. Save ideas from your books, and a few come back each day to keep, reword or try in real life. No account and no ads; ideas and notes are stored on the phone. Bitloom's own product, from concept and design to development, now preparing for launch."
       },
       "holaEspanol": {
         "title": "Hola Español",

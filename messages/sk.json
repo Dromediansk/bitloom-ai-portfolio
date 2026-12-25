@@ -68,10 +68,10 @@
         },
         "readnest": {
           "name": "Readnest",
-          "for": "Čitatelia, ktorí si chcú z kníh zapamätať viac a využiť to.",
-          "did": "Návrh produktu, dizajn a full-stack vývoj. Uložené myšlienky sa každý deň po troškách pripomínajú; bez účtu, poznámky zostávajú v telefóne.",
+          "for": "Čitatelia, ktorí si chcú z kníh viac zapamätať a využiť to v praxi.",
+          "did": "Návrh produktu, dizajn a vývoj pre Android a iOS. Aplikácia každý deň pripomenie niekoľko uložených myšlienok; bez účtu, poznámky sú uložené v telefóne.",
           "fibre": "React Native, Expo, TypeScript",
-          "state": "Pred spustením."
+          "state": "Pred spustením. Zdrojový kód je verejný."
         },
         "holaEspanol": {
           "name": "Hola Español",
@@ -231,7 +231,7 @@
       },
       "readnest": {
         "title": "Readnest",
-        "description": "Mobilná aplikácia, vďaka ktorej si z kníh zapamätáte viac. Myšlienku si uložíte za pár sekúnd a každý deň sa vám ich niekoľko pripomenie: necháte si ich, prepíšete vlastnými slovami alebo vyskúšate v praxi. Bez účtu a bez reklám, myšlienky a poznámky sú uložené v telefóne. Návrh produktu, dizajn a full-stack vývoj od Bitloomu, momentálne pred spustením."
+        "description": "Mobilná aplikácia pre Android a iOS, vďaka ktorej si z kníh zapamätáte viac. Uložíte si myšlienky, ktoré vás zaujali, a aplikácia vám každý deň niekoľko z nich pripomenie: necháte si ich, prepíšete vlastnými slovami alebo vyskúšate v praxi. Bez účtu a bez reklám, myšlienky a poznámky sú uložené v telefóne. Vlastný produkt Bitloomu od návrhu cez dizajn až po vývoj, momentálne pred spustením."
       },
       "holaEspanol": {
         "title": "Hola Español",
