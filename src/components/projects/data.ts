@@ -34,6 +34,7 @@ const projectsData: ProjectData[] = [
     technologies: ["React Native", "Expo", "TypeScript"],
     swatch: { weave: "satin", weft: "pale", warp: "indigo" },
     image: "/images/projects/project_readnest.jpg",
+    githubRepo: "readnest",
   },
   {
     key: "holaEspanol",
