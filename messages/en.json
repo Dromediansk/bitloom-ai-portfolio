@@ -703,6 +703,77 @@
       }
     }
   },
+  "readnestPrivacy": {
+    "title": "Readnest Privacy Policy",
+    "metaDescription": "Readnest privacy policy: your books and ideas are stored on your device, with no account and no advertising. See what the app sends, and to whom.",
+    "lastUpdated": "Last updated: December 23, 2026",
+    "intro": "This app respects your privacy and is designed to work without collecting personal data.",
+    "sections": {
+      "dataCollection": {
+        "title": "Data Collection",
+        "content": {
+          "paragraph1": "The developer does not collect any personal data.",
+          "paragraph2": "Your books, ideas, notes, tags, and review history are stored locally on your device. Ideas, notes, and tags are never sent anywhere by the app."
+        }
+      },
+      "dataStorage": {
+        "title": "Data Storage",
+        "content": {
+          "paragraph1": "Your data remains on your device and is not accessible to the developer. If you delete the app, all data it stored on the device is removed. If your phone's own backup is turned on, for example to your Google account, it may include the app's data. You control this in your phone's settings."
+        }
+      },
+      "thirdParty": {
+        "title": "Third-Party Services",
+        "content": {
+          "paragraph1": "The app does not use advertising, tracking, or analytics services to follow what you do. One component, Google's ML Kit, sends Google technical data about its own use. See Camera below."
+        }
+      },
+      "findingBooks": {
+        "title": "Finding Books",
+        "content": {
+          "paragraph1": "When you search for a book or scan its barcode, the app sends the title or author you type, or the ISBN, to <openLibrary>Open Library</openLibrary>, a service of the Internet Archive, to find the author, cover and description. Searching starts while you type. When you choose “Find cover” or “Find online” for a book you already have, the app sends its title and author.",
+          "paragraph2": "Book covers are loaded from its servers and then kept on your device. As with any internet request, the service can see your IP address. The app sends nothing else about you, and requests go directly from your device, not through the developer. You can also add books without searching, by typing the details yourself."
+        }
+      },
+      "camera": {
+        "title": "Camera",
+        "content": {
+          "paragraph1": "The camera is used only when you scan a book's barcode. The app does not save or send these images.",
+          "paragraph2": "On Android, Google's ML Kit reads the barcode on your device and does not send the images or results to Google. ML Kit does send Google technical data for diagnostics and usage analytics, such as device and app information, an identifier, performance, and error codes. <googlePrivacy>Google's privacy policy</googlePrivacy> applies to it."
+        }
+      },
+      "reminders": {
+        "title": "Reminders",
+        "content": {
+          "paragraph1": "If you turn on the daily reminder, it is created on your device. It shows only how many ideas are ready, never their text."
+        }
+      },
+      "appUpdates": {
+        "title": "App Updates",
+        "content": {
+          "paragraph1": "The app uses Expo's over-the-air update service to deliver improvements. On launch, it checks Expo's servers for a new version, which involves a basic technical request (such as app and device runtime information). No personal data, books, ideas, or activity data is sent during this check."
+        }
+      },
+      "contact": {
+        "title": "Contact",
+        "content": {
+          "paragraph1": "The app includes options to contact the developer by email (<email>info@bitloom.sk</email>) or by opening the developer's website (bitloom.sk) in your browser. These open your external email or browser app and are handled according to those services' own privacy policies."
+        }
+      },
+      "control": {
+        "title": "Your Control",
+        "content": {
+          "paragraph1": "You are fully in control of your data. There is currently no account system or cloud synchronization."
+        }
+      },
+      "changes": {
+        "title": "Changes to This Policy",
+        "content": {
+          "paragraph1": "If privacy-related features are added in the future, this policy will be updated and users will be informed."
+        }
+      }
+    }
+  },
   "common": {
     "close": "Close"
   },

@@ -51,6 +51,7 @@ messages # i18n translation files (en.json, sk.json)
 - `/testimonials` or `/en/testimonials` → Client testimonials and success stories
 - `/imprint` or `/en/imprint` → Imprint / legal information
 - `/privacy` or `/en/privacy` → Privacy policy (GDPR)
+- `/readnest/privacy` or `/en/readnest/privacy` → Privacy policy of the Readnest app (linked from its store listing, keep the URL stable; the text mirrors `app/privacy-policy.tsx` in the readnest repo)
 - Unknown paths fall through `src/app/[locale]/[...rest]` to the localized `not-found` page
 - `blog.bitloom.sk` → External blog link (opens in new tab)
 

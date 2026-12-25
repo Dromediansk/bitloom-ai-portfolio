@@ -703,6 +703,77 @@
       }
     }
   },
+  "readnestPrivacy": {
+    "title": "Ochrana súkromia v aplikácii Readnest",
+    "metaDescription": "Zásady ochrany súkromia aplikácie Readnest: knihy a myšlienky sú uložené vo vašom zariadení, bez účtu a bez reklám. Prečítajte si, čo aplikácia odosiela a komu.",
+    "lastUpdated": "Posledná aktualizácia: 23. december 2026",
+    "intro": "Táto aplikácia rešpektuje vaše súkromie a je navrhnutá tak, aby fungovala bez zhromažďovania osobných údajov.",
+    "sections": {
+      "dataCollection": {
+        "title": "Zhromažďovanie údajov",
+        "content": {
+          "paragraph1": "Vývojár nezhromažďuje žiadne osobné údaje.",
+          "paragraph2": "Vaše knihy, myšlienky, poznámky, štítky a história opakovania sú uložené lokálne vo vašom zariadení. Myšlienky, poznámky a štítky aplikácia nikam neposiela."
+        }
+      },
+      "dataStorage": {
+        "title": "Ukladanie údajov",
+        "content": {
+          "paragraph1": "Vaše údaje zostávajú vo vašom zariadení a vývojár k nim nemá prístup. Ak aplikáciu odstránite, odstránia sa aj všetky údaje, ktoré v zariadení uložila. Ak máte zapnuté zálohovanie telefónu, napríklad do účtu Google, záloha môže obsahovať aj údaje aplikácie. Zálohovanie ovládate v nastaveniach telefónu."
+        }
+      },
+      "thirdParty": {
+        "title": "Služby tretích strán",
+        "content": {
+          "paragraph1": "Aplikácia nepoužíva reklamné, sledovacie ani analytické služby na sledovanie vašej činnosti. Jedna súčasť, Google ML Kit, posiela spoločnosti Google technické údaje o vlastnom používaní. Pozrite si časť Fotoaparát."
+        }
+      },
+      "findingBooks": {
+        "title": "Vyhľadávanie kníh",
+        "content": {
+          "paragraph1": "Keď vyhľadávate knihu alebo naskenujete jej čiarový kód, aplikácia pošle zadaný názov, autora alebo ISBN službe <openLibrary>Open Library</openLibrary>, ktorú prevádzkuje Internet Archive, aby našla autora, obálku a popis. Vyhľadáva sa už počas písania. Keď pri knihe, ktorú už máte, zvolíte „Find cover“ alebo „Find online“, aplikácia pošle jej názov a autora.",
+          "paragraph2": "Obálky kníh sa načítajú z jej serverov a potom zostanú uložené vo vašom zariadení. Ako pri každej internetovej požiadavke, služba vidí vašu IP adresu. Aplikácia o vás neposiela nič ďalšie a požiadavky idú priamo z vášho zariadenia, nie cez vývojára. Knihy môžete pridať aj bez vyhľadávania, ručným zadaním údajov."
+        }
+      },
+      "camera": {
+        "title": "Fotoaparát",
+        "content": {
+          "paragraph1": "Fotoaparát sa používa iba pri skenovaní čiarového kódu knihy. Aplikácia tieto snímky neukladá ani neposiela.",
+          "paragraph2": "V systéme Android číta čiarový kód priamo vo vašom zariadení súčasť Google ML Kit, ktorá snímky ani výsledky spoločnosti Google neposiela. ML Kit však posiela spoločnosti Google technické údaje na diagnostiku a analýzu používania, napríklad informácie o zariadení a aplikácii, identifikátor, údaje o výkone a kódy chýb. Vzťahujú sa na ne <googlePrivacy>pravidlá ochrany súkromia spoločnosti Google</googlePrivacy>."
+        }
+      },
+      "reminders": {
+        "title": "Pripomienky",
+        "content": {
+          "paragraph1": "Ak si zapnete dennú pripomienku, vytvorí sa vo vašom zariadení. Zobrazuje iba počet pripravených myšlienok, nikdy nie ich text."
+        }
+      },
+      "appUpdates": {
+        "title": "Aktualizácie aplikácie",
+        "content": {
+          "paragraph1": "Aplikácia používa na doručovanie vylepšení službu Expo, ktorá umožňuje aktualizácie cez internet. Pri spustení overí na serveroch Expo, či je dostupná nová verzia. Odošle pritom základnú technickú požiadavku (napríklad informácie o verzii aplikácie a prostredí zariadenia). Osobné údaje, knihy, myšlienky ani údaje o vašej aktivite sa pri tejto kontrole neposielajú."
+        }
+      },
+      "contact": {
+        "title": "Kontakt",
+        "content": {
+          "paragraph1": "Z aplikácie môžete vývojára kontaktovať e-mailom (<email>info@bitloom.sk</email>) alebo si v prehliadači otvoriť jeho webovú stránku (bitloom.sk). Otvorí sa vaša e-mailová aplikácia alebo prehliadač, na ktoré sa vzťahujú ich vlastné zásady ochrany súkromia."
+        }
+      },
+      "control": {
+        "title": "Vaša kontrola",
+        "content": {
+          "paragraph1": "Svoje údaje máte plne pod kontrolou. Aplikácia momentálne nemá používateľské účty ani synchronizáciu cez cloud."
+        }
+      },
+      "changes": {
+        "title": "Zmeny týchto zásad",
+        "content": {
+          "paragraph1": "Ak v budúcnosti pribudnú funkcie, ktoré sa týkajú súkromia, tieto zásady aktualizujeme a používateľov o tom budeme informovať."
+        }
+      }
+    }
+  },
   "common": {
     "close": "Zavrieť"
   },
